@@ -1,0 +1,20 @@
+# Nicenic Domain Tools
+
+This repository includes open-source utilities and scripts built by **Nicenic.NET** for domain automation and DNS management.
+
+---
+
+### 🧰 Tools
+- Bulk WHOIS query tool  
+- Domain availability checker  
+- DNS record batch updater  
+- SSL validation helper  
+
+---
+
+### 🚀 Usage
+Each tool includes setup instructions in its own folder.  
+You can clone the repo and run scripts locally for your domain portfolio.
+
+```bash
+git clone https://github.com/nicenic-official/nicenic-domains-tools.git
